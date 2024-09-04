@@ -49,7 +49,7 @@ go back to vs code to select your interpreter.
 ---
 finally, run the game by pressing the triange (play button) enjoy!
 ---
-![image](https://github.com/user-attachments/assets/d7444aea-8917-4fa3-81f3-213dcd58801d)
+![image](https://github.com/user-attachments/assets/4a47341a-06c4-4022-93b9-8e22467efeb3)
 ---
 ![image](https://github.com/user-attachments/assets/3be9693b-b63f-45d9-8cc6-6a75bf1fdc2f)
 
