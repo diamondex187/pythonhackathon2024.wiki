@@ -43,7 +43,7 @@ now download pygame in the environment.
 ---
 go back to vs code to select your interpreter.
 ---
-![image](https://github.com/user-attachments/assets/1898a46c-a028-4d25-b00d-a5a627c34da2)
+![image](https://github.com/user-attachments/assets/82ca4544-dc7b-477f-a089-fa0f0f7aa3f5)
 ---
 ![image](https://github.com/user-attachments/assets/5fbdc603-66a8-41f1-98c4-895af8f2a0a0)
 ---
