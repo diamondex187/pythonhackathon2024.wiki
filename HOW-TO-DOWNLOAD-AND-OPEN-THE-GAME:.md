@@ -15,13 +15,14 @@ file should be zipped, looks like image above:
 ---
 right click and extract file.
 ---
-file should have contents like this, click on flappy.py.
+file should have contents like this.
 ---
 ![image](https://github.com/user-attachments/assets/3bf686df-3290-4422-8ff6-453b7bb1d154)
 ---
-flappy.py should open as below. if it doesn't, you'll need an application to open the py file. in this case, you can download Visual Studio Code, [from here](https://code.visualstudio.com)
+Open the folder using code editor. if you don't have one, you'll need an application to open the folder. in this case, you can download Visual Studio Code, [from here](https://code.visualstudio.com). (REMEMBER, YOU SHOULD NOT ONLY OPEN THE PY FILE. YOU MUST OPEN THE FOLDER ENTIRELY)
 ---
 ![image](https://github.com/user-attachments/assets/6cb0371b-7338-438c-9616-7547db06a98e)
+![image](https://github.com/user-attachments/assets/ebeb1d86-2fd9-4fd3-b578-d3f2280a670e)
 ---
 now, you'll probably need an interpreter. You can make one using anaconda [download from here](https://www.anaconda.com)
 --- 
