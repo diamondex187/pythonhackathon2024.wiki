@@ -1,5 +1,5 @@
 ## 1. DOWNLOAD THE FILE
-enter the pythonhackathon2024 repo, and you should find this file on the code page:
+enter the [pythonhackathon2024](https://github.com/diamondex187/pythonhackathon2024) repo, and you should find this file on the code page:
 ---
 ![image](https://github.com/user-attachments/assets/9e15d2e7-0ee7-4082-85a2-e0616183fef6)
 ---
