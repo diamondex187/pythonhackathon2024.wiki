@@ -28,6 +28,32 @@ now, you'll probably need an interpreter. You can make one using anaconda [downl
 after download, you should have anaconda Powershell prompt. Open it
 ---
 ![image](https://github.com/user-attachments/assets/2b37e263-2e54-4838-ba39-aef4586ce332)
+---
+when the promptshell opens, type in the following: (make sure its the latest version 3.12)
+---
+![image](https://github.com/user-attachments/assets/88c466f3-7585-49cb-947d-59222bd898f1)
+---
+go through the process of selecting y/n. Then, activate the environment.
+---
+![image](https://github.com/user-attachments/assets/83047bf7-bebd-4acc-a52a-3759a4eee2fc)
+---
+now download pygame in the environment. 
+---
+![image](https://github.com/user-attachments/assets/697dbd7c-7266-41ef-add4-af6047311cd5)
+---
+go back to vs code to select your interpreter.
+---
+![image](https://github.com/user-attachments/assets/1898a46c-a028-4d25-b00d-a5a627c34da2)
+---
+![image](https://github.com/user-attachments/assets/5fbdc603-66a8-41f1-98c4-895af8f2a0a0)
+---
+finally, run the game by pressing the triange (play button) enjoy!
+---
+![image](https://github.com/user-attachments/assets/d7444aea-8917-4fa3-81f3-213dcd58801d)
+---
+![image](https://github.com/user-attachments/assets/3be9693b-b63f-45d9-8cc6-6a75bf1fdc2f)
+
+---
 
 
 
