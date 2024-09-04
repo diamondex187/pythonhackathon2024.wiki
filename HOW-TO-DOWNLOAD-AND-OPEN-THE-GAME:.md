@@ -29,7 +29,7 @@ after download, you should have anaconda Powershell prompt. Open it
 ---
 ![image](https://github.com/user-attachments/assets/2b37e263-2e54-4838-ba39-aef4586ce332)
 ---
-when the promptshell opens, type in the following: (make sure its the latest version 3.12)
+when the promptshell opens, type in the following: (make sure its the latest python version 3.12)
 ---
 ![image](https://github.com/user-attachments/assets/88c466f3-7585-49cb-947d-59222bd898f1)
 ---
