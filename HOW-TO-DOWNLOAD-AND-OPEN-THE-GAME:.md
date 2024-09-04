@@ -24,9 +24,13 @@ Open the folder using code editor. if you don't have one, you'll need an applica
 ![image](https://github.com/user-attachments/assets/6cb0371b-7338-438c-9616-7547db06a98e)
 ![image](https://github.com/user-attachments/assets/ebeb1d86-2fd9-4fd3-b578-d3f2280a670e)
 ---
-now, you'll probably need an interpreter. You can make one using anaconda [download from here](https://www.anaconda.com)
+You should have all the files needed to run the game at the explorer bar
+---
+![image](https://github.com/user-attachments/assets/e7b4c3ed-be8a-4851-80ae-ffaa75f75c7b)
+---
+now, you'll probably need an interpreter. You can make one using anaconda, or any python distributor [download anaconda from here](https://www.anaconda.com)
 --- 
-after download, you should have anaconda Powershell prompt. Open it
+after download, you should have anaconda Powershell prompt. Search for in start bar and open it
 ---
 ![image](https://github.com/user-attachments/assets/2b37e263-2e54-4838-ba39-aef4586ce332)
 ---
