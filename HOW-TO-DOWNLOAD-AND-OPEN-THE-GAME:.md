@@ -21,8 +21,10 @@ file should have contents like this.
 ---
 Open the folder using code editor. if you don't have one, you'll need an application to open the folder. in this case, you can download Visual Studio Code, [from here](https://code.visualstudio.com). (REMEMBER, YOU SHOULD NOT ONLY OPEN THE PY FILE. YOU MUST OPEN THE "flappy" FOLDER ENTIRELY)
 ---
-![image](https://github.com/user-attachments/assets/6cb0371b-7338-438c-9616-7547db06a98e)
+![image](https://github.com/user-attachments/assets/d942d36c-c673-4ebc-a642-03bb1f279a55)
 ![image](https://github.com/user-attachments/assets/ebeb1d86-2fd9-4fd3-b578-d3f2280a670e)
+![image](https://github.com/user-attachments/assets/90f365d4-312c-4a3f-a91d-155b2f303ba8)
+![image](https://github.com/user-attachments/assets/6cb0371b-7338-438c-9616-7547db06a98e)
 ---
 You should have all the files needed to run the game at the explorer bar
 ---
